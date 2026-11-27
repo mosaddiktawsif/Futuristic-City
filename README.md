@@ -2,43 +2,30 @@
 
 
 
-\# 🌆 Futuristic City View — OpenGL/GLUT Animation
+ 🌆 Futuristic City View — OpenGL/GLUT Animation
 
 
 
 An interactive 2D animated \*\*futuristic city\*\* built with \*\*C++ and OpenGL (GLUT)\*\*. The scene features a hover train, flying cars, ground vehicles, drifting clouds, and color-shifting skyscrapers — all controlled by keyboard and mouse input in real time.
 
+✨ Features
 
+🚄 \*\*Hover Train\*\* gliding along an elevated track
 
-\---
+🚗 \*\*Two Ground Cars\*\* (red \& blue) driving on a scrolling road
 
+🛸 \*\*Two Flying Cars\*\* (orange \& green) hovering above the city
 
+☁️ \*\*Animated Clouds\*\* drifting across the sky
 
-\## ✨ Features
+🏢 \*\*Five Skyscrapers\*\* with randomized colors on demand
 
+🌳 \*\*Trees\*\* and \*\*Pillars\*\* for scene depth
 
+🎮 \*\*Real-time keyboard and mouse interaction\*\*
 
-\- 🚄 \*\*Hover Train\*\* gliding along an elevated track
-
-\- 🚗 \*\*Two Ground Cars\*\* (red \& blue) driving on a scrolling road
-
-\- 🛸 \*\*Two Flying Cars\*\* (orange \& green) hovering above the city
-
-\- ☁️ \*\*Animated Clouds\*\* drifting across the sky
-
-\- 🏢 \*\*Five Skyscrapers\*\* with randomized colors on demand
-
-\- 🌳 \*\*Trees\*\* and \*\*Pillars\*\* for scene depth
-
-\- 🎮 \*\*Real-time keyboard and mouse interaction\*\*
-
-
-
-\---
-
-
-
-\## 🎮 Controls
+ 
+ 🎮 Controls
 
 
 
@@ -62,11 +49,7 @@ An interactive 2D animated \*\*futuristic city\*\* built with \*\*C++ and OpenGL
 
 
 
-\---
-
-
-
-\## 🛠 Technologies Used
+🛠 Technologies Used
 
 
 
@@ -84,15 +67,11 @@ An interactive 2D animated \*\*futuristic city\*\* built with \*\*C++ and OpenGL
 
 
 
-\---
+
+🚀 How to Run Locally
 
 
-
-\## 🚀 How to Run Locally
-
-
-
-\### Prerequisites
+Prerequisites
 
 \- A C++ compiler (MinGW / MSVC / g++)
 
@@ -102,8 +81,7 @@ An interactive 2D animated \*\*futuristic city\*\* built with \*\*C++ and OpenGL
 
 
 
-\### Steps (Windows — Code::Blocks)
-
+Steps (Windows — Code::Blocks)
 
 
 1\. \*\*Install freeglut\*\*
